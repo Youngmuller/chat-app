@@ -1,0 +1,6 @@
+flask
+flask-socketio
+simple-websocket
+flask-sqlalchemy
+gunicorn
+psycopg[binary]
